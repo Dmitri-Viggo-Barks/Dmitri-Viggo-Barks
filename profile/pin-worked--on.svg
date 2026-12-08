@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">Small embedded systems project for a compact curtain bot openning and closing curtains</tspan><tspan dy="1.2em" x="25">wirelessly controlled by a smart switch. Battery-powered, single DC Motor, BLE communication,</tspan><tspan dy="1.2em" x="25">ToF sensors, and using ESP-IDF framework</tspan>
+      <tspan dy="1.2em" x="25">A compact curtain bot openning and closing curtains wirelessly controlled by a smart switch.</tspan><tspan dy="1.2em" x="25">Battery-powered, single DC Motor, BLE communication, ToF sensors, and using ESP-IDF</tspan><tspan dy="1.2em" x="25">framework</tspan>
     </text>
 
     <g transform="translate(30, 75)">
