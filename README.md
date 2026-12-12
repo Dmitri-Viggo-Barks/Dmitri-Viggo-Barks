@@ -9,7 +9,7 @@
 ![college-program-tag](https://img.shields.io/badge/-%F0%9F%92%BB%EF%B8%8F%20Computer%20Engineering-gray?style=flat) &emsp;
 ![nationality-tag](https://img.shields.io/badge/-%F0%9F%87%B5%F0%9F%87%AD%EF%B8%8FFilipino-gray?style=flat)
     
-3rd Year College student enrolled in a Computer Engineering program in the Philippines striving to break into Embedded Software Engineering, Firmware Engineering, or Embedded Systems, or areas similar to those.
+3rd Year College student enrolled in a Computer Engineering program in the Philippines striving to get into Embedded Software Engineering, Robotics Engineering, IoT Engineering, or Embedded Systems, or areas similar to those.
 <br/>
 
 </div>
