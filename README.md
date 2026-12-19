@@ -1,5 +1,5 @@
 <div align=center>
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A001F3F%2C50%3A0066CC%2C100%3A87CEEB&height=200&section=header&text=Dmitri%20Viggo%20Barks%20%20%20%20JM&fontSize=50&animation=fadeIn&fontColor=ffffff" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A001F3F%2C50%3A0066CC%2C100%3A87CEEB&height=150&section=header&text=Dmitri%20Viggo%20Barks%20%20%20%20JM&fontSize=40&animation=fadeIn&fontColor=ffffff" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&height=30&lines=Embedded%20Systems%20Software%3BRobotics%3BInternet%20of%20Things%3BSoftware%20in%20Hardware" alt="Typing SVG" />
     
 ![sex-tag](https://img.shields.io/badge/-%E2%99%82%EF%B8%8F%20he%20%2F%20him-gray?style=flat) &emsp;
